@@ -1,8 +1,8 @@
 {
-  "version": "1.17.0",
-  "build": 34,
-  "notes": "便签 1.17：修好齿轮菜单里的新建、置顶、层叠、堆叠、删除和右上角 × 关闭都没反应的问题；齿轮左边新增大头钉，点一下就能钉在最顶层；齿轮里新增透明度调节（100%–40% 或更透明/更不透明）。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.17.0-universal.zip",
-  "sha256": "bc371992ce674e0ee763cb8beacbcdf2f56413425ea652dc4c65118facdf7ddd",
+  "version": "1.17.1",
+  "build": 35,
+  "notes": "便签 1.17.1：截图时不再把便签窗口藏起来，便签会照原样被截进画面（区域截图和全屏截图都是）。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.17.1-universal.zip",
+  "sha256": "3e11752bb492ba41f8f23bbdcd32dba97315a904a30cb4be4ffa7bb472899877",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
