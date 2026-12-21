@@ -1,8 +1,8 @@
 {
-  "version": "1.19.0",
-  "build": 37,
-  "notes": "便签改成不规则纸堆：在纸堆上点右键选「展开」，所有便签从堆顶向右下错开；鼠标离开所有便签 0.6 秒后自动缩回原来的纸堆位置（右键里的「堆叠」也能立刻收回）。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.19.0-universal.zip",
-  "sha256": "14664b404f01275af8959292eaa9cd108cb2195d1291ca26ca6e49d03da65563",
+  "version": "1.20.0",
+  "build": 38,
+  "notes": "修复菜单顶部 Cheeeeese! 像素 logo 在真机上不显示（现在是深色菜单主题下的完整横幅）；堆叠便签后拖动任意一张会带动整叠一起移动，展开与自动缩回不受影响。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.20.0-universal.zip",
+  "sha256": "c3b71d26ac52fbeea30669a8e98272bc58c93eb00e229169c5baecc86560a557",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
