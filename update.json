@@ -1,8 +1,8 @@
 {
-  "version": "1.12.0",
-  "build": 27,
-  "notes": "标注新增马赛克涂抹：按住左键涂过要遮住的地方，笔迹底下变成方块；预设颜色新增荧光粉、荧光蓝、荧光紫。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/HG-MAC-TOOLS-1.12.0-universal.zip",
-  "sha256": "160859f421e85d06671bb8403c184bc0101d50673507b416759b2a60912182a5",
+  "version": "1.12.1",
+  "build": 28,
+  "notes": "软件改名为 茄子！：界面文字、应用名和安装包都换成新名字，原来的设置保留。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.12.1-universal.zip",
+  "sha256": "4fe72ef05463e35e8b1b6ddb4a1f46997dd3eb23da7962839277fd4e79c69f11",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
