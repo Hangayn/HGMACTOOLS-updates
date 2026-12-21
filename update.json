@@ -1,8 +1,8 @@
 {
-  "version": "1.15.0",
-  "build": 32,
-  "notes": "便签大改版：可开多张便签；每张有可写的大标题、纸张纹理；设置收进右上角悬停才出现的齿轮（新建、置顶、层叠全部、堆叠全部、字体、缩放字号、预设颜色 + 色盘自选、删除）。旧便签自动迁移。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.15.0-universal.zip",
-  "sha256": "63f0503d8473d0781113c3a92fc639e219319cdf47aacba5d3ac8148996a4097",
+  "version": "1.16.0",
+  "build": 33,
+  "notes": "便签 1.16：纸改成直角方形，右下带折角翘边和投影；新增待办清单，打勾后文字变灰并加删除线；窗口去掉标题栏，修好右上角齿轮点不上的问题（齿轮旁新增加一个 × 关闭便签）。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.16.0-universal.zip",
+  "sha256": "75bb8aefdb2f711dce75faca1bf2e22868ee6f3569b3a30f1a6972849c5d2927",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }

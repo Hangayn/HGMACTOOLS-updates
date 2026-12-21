@@ -12,7 +12,7 @@
 
 ## 下载
 
-当前版本：**[茄子！-1.15.0-universal.zip](./茄子！-1.15.0-universal.zip)**（1.8 MB）
+当前版本：**[茄子！-1.16.0-universal.zip](./茄子！-1.16.0-universal.zip)**（1.8 MB）
 
 1. 解压，把 `茄子！.app` 拖进「应用程序」
 2. 第一次打开若提示「无法验证开发者」，右键 →「打开」即可（自签名，没有苹果开发者证书）
@@ -36,7 +36,7 @@ A tiny macOS utility I wrote for myself: screenshots, screen recording, and a fe
 
 ## Download
 
-Current build: **[茄子！-1.15.0-universal.zip](./茄子！-1.15.0-universal.zip)** (1.8 MB)
+Current build: **[茄子！-1.16.0-universal.zip](./茄子！-1.16.0-universal.zip)** (1.8 MB)
 
 Unzip, drag `茄子！.app` into Applications. If macOS complains it cannot verify the developer, right-click → Open (the app is self-signed, no Apple Developer certificate). Requires macOS 12.3+, universal (Intel + Apple Silicon).
 
