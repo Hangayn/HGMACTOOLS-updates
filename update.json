@@ -1,8 +1,8 @@
 {
-  "version": "1.14.0",
-  "build": 31,
-  "notes": "便签可改纸色和字体：纸色有黄/粉/绿/蓝/紫/灰/深色，字色自动配对；字体按本机已装字体列出（苹方/宋体/楷体/圆体/冬青黑体/黑体/等宽），字号仍可 A−/A＋ 调整。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.14.0-universal.zip",
-  "sha256": "3c8fa7efe49602e2325552d33ef2698f908804f4d623fdd7e41df1759c96a186",
+  "version": "1.15.0",
+  "build": 32,
+  "notes": "便签大改版：可开多张便签；每张有可写的大标题、纸张纹理；设置收进右上角悬停才出现的齿轮（新建、置顶、层叠全部、堆叠全部、字体、缩放字号、预设颜色 + 色盘自选、删除）。旧便签自动迁移。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.15.0-universal.zip",
+  "sha256": "63f0503d8473d0781113c3a92fc639e219319cdf47aacba5d3ac8148996a4097",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
