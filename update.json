@@ -1,8 +1,8 @@
 {
-  "version": "1.13.0",
-  "build": 30,
-  "notes": "新增便签：主窗口、菜单栏或「工具 → 便签」打开，纯文本边写边自动保存、可置顶、可调字号，关窗或重启后内容还在。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.13.0-universal.zip",
-  "sha256": "bb8351aeee9158fe801d13d488285911931ad3c811507ff44fbd4f5f5933df43",
+  "version": "1.14.0",
+  "build": 31,
+  "notes": "便签可改纸色和字体：纸色有黄/粉/绿/蓝/紫/灰/深色，字色自动配对；字体按本机已装字体列出（苹方/宋体/楷体/圆体/冬青黑体/黑体/等宽），字号仍可 A−/A＋ 调整。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.14.0-universal.zip",
+  "sha256": "3c8fa7efe49602e2325552d33ef2698f908804f4d623fdd7e41df1759c96a186",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
