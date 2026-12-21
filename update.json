@@ -1,8 +1,8 @@
 {
-  "version": "1.17.1",
-  "build": 35,
-  "notes": "便签 1.17.1：截图时不再把便签窗口藏起来，便签会照原样被截进画面（区域截图和全屏截图都是）。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.17.1-universal.zip",
-  "sha256": "3e11752bb492ba41f8f23bbdcd32dba97315a904a30cb4be4ffa7bb472899877",
+  "version": "1.18.0",
+  "build": 36,
+  "notes": "菜单栏面板顶部换成整宽的像素画「Cheeeeese!」logo；底部的「退出」按钮改成单独两个字、靠右对齐。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.18.0-universal.zip",
+  "sha256": "c6e83c54028a1658badc43a7929ef2cf9a2812884875a453d0e14ace0dacee84",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
