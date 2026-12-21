@@ -6,13 +6,13 @@
 - 拖选区时停一下会冒出放大镜，能看到起点/终点像素坐标；框出来之后还能拖四边四角微调，或者捏住中间的小圆点整块挪
 - 录屏：整屏或区域，可选系统声音 + 麦克风（系统声音要 macOS 15 起）
 - 菜单栏杂货铺：网络信息、隐藏文件开关、重启 Finder、开机自启
-- 图标随你换：斑斑 / 包乔治 / 黑黑 / 胡子，或者上传自己的方形 PNG
+- 图标随你换：斑斑 / 茄子 / 黑黑 / 胡子，或者上传自己的方形 PNG
 - 几套半透明暗色主题
 - 自带更新器：点一下「检查更新」，它自己下载 → 校验 sha256 → 替换 → 重启
 
 ## 下载
 
-当前版本：**[茄子！-1.12.1-universal.zip](./茄子！-1.12.1-universal.zip)**（2.7 MB）
+当前版本：**[茄子！-1.12.2-universal.zip](./茄子！-1.12.2-universal.zip)**（1.6 MB）
 
 1. 解压，把 `茄子！.app` 拖进「应用程序」
 2. 第一次打开若提示「无法验证开发者」，右键 →「打开」即可（自签名，没有苹果开发者证书）
@@ -36,7 +36,7 @@ A tiny macOS utility I wrote for myself: screenshots, screen recording, and a fe
 
 ## Download
 
-Current build: **[茄子！-1.12.1-universal.zip](./茄子！-1.12.1-universal.zip)** (2.7 MB)
+Current build: **[茄子！-1.12.2-universal.zip](./茄子！-1.12.2-universal.zip)** (2.7 MB)
 
 Unzip, drag `茄子！.app` into Applications. If macOS complains it cannot verify the developer, right-click → Open (the app is self-signed, no Apple Developer certificate). Requires macOS 12.3+, universal (Intel + Apple Silicon).
 

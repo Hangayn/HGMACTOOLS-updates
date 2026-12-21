@@ -1,8 +1,8 @@
 {
-  "version": "1.12.1",
-  "build": 28,
-  "notes": "软件改名为 茄子！：界面文字、应用名和安装包都换成新名字，原来的设置保留。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.12.1-universal.zip",
-  "sha256": "4fe72ef05463e35e8b1b6ddb4a1f46997dd3eb23da7962839277fd4e79c69f11",
+  "version": "1.12.2",
+  "build": 29,
+  "notes": "默认图标换成像素茄子脸：「茄子」预设接替原「包乔治」，已选默认图标的用户升级后直接换图。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.12.2-universal.zip",
+  "sha256": "105b62fb8253919cf7adc128ff8b1bb1dd24fc20b507ea01d7b40ca5f645ccdc",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
