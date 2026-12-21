@@ -1,8 +1,8 @@
 {
-  "version": "1.12.2",
-  "build": 29,
-  "notes": "默认图标换成像素茄子脸：「茄子」预设接替原「包乔治」，已选默认图标的用户升级后直接换图。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.12.2-universal.zip",
-  "sha256": "105b62fb8253919cf7adc128ff8b1bb1dd24fc20b507ea01d7b40ca5f645ccdc",
+  "version": "1.13.0",
+  "build": 30,
+  "notes": "新增便签：主窗口、菜单栏或「工具 → 便签」打开，纯文本边写边自动保存、可置顶、可调字号，关窗或重启后内容还在。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.13.0-universal.zip",
+  "sha256": "bb8351aeee9158fe801d13d488285911931ad3c811507ff44fbd4f5f5933df43",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
