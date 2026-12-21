@@ -1,8 +1,8 @@
 {
-  "version": "1.18.0",
-  "build": 36,
-  "notes": "菜单栏面板顶部换成整宽的像素画「Cheeeeese!」logo；底部的「退出」按钮改成单独两个字、靠右对齐。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.18.0-universal.zip",
-  "sha256": "c6e83c54028a1658badc43a7929ef2cf9a2812884875a453d0e14ace0dacee84",
+  "version": "1.19.0",
+  "build": 37,
+  "notes": "便签改成不规则纸堆：在纸堆上点右键选「展开」，所有便签从堆顶向右下错开；鼠标离开所有便签 0.6 秒后自动缩回原来的纸堆位置（右键里的「堆叠」也能立刻收回）。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.19.0-universal.zip",
+  "sha256": "14664b404f01275af8959292eaa9cd108cb2195d1291ca26ca6e49d03da65563",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
