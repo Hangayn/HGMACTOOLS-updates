@@ -1,8 +1,8 @@
 {
-  "version": "1.16.0",
-  "build": 33,
-  "notes": "便签 1.16：纸改成直角方形，右下带折角翘边和投影；新增待办清单，打勾后文字变灰并加删除线；窗口去掉标题栏，修好右上角齿轮点不上的问题（齿轮旁新增加一个 × 关闭便签）。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.16.0-universal.zip",
-  "sha256": "75bb8aefdb2f711dce75faca1bf2e22868ee6f3569b3a30f1a6972849c5d2927",
+  "version": "1.17.0",
+  "build": 34,
+  "notes": "便签 1.17：修好齿轮菜单里的新建、置顶、层叠、堆叠、删除和右上角 × 关闭都没反应的问题；齿轮左边新增大头钉，点一下就能钉在最顶层；齿轮里新增透明度调节（100%–40% 或更透明/更不透明）。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.17.0-universal.zip",
+  "sha256": "bc371992ce674e0ee763cb8beacbcdf2f56413425ea652dc4c65118facdf7ddd",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
