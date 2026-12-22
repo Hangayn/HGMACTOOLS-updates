@@ -7,12 +7,13 @@
 - 录屏：整屏或区域，可选系统声音 + 麦克风（系统声音要 macOS 15 起）
 - 菜单栏杂货铺：网络信息、便签、隐藏文件开关、重启 Finder、开机自启
 - 图标随你换：斑斑 / 乔治 / 茄子 / 黑黑 / 胡子，或者上传自己的方形 PNG
+- 便签：多张可折叠的便签条 + 待办清单，右键可新建 / 折叠 / 置顶 / 删除
 - 几套半透明暗色主题
 - 自带更新器：点一下「检查更新」，它自己下载 → 校验 sha256 → 替换 → 重启
 
 ## 下载
 
-当前版本：**[茄子！-1.21.0-universal.zip](./茄子！-1.21.0-universal.zip)**（2.4 MB）
+当前版本：**[茄子！-1.22.0-universal.zip](./茄子！-1.22.0-universal.zip)**（2.4 MB）
 
 1. 解压，把 `茄子！.app` 拖进「应用程序」
 2. 第一次打开若提示「无法验证开发者」，右键 →「打开」即可（自签名，没有苹果开发者证书）
@@ -31,12 +32,13 @@ A tiny macOS utility I wrote for myself: screenshots, screen recording, and a fe
 - Screen recording: full screen or a region, with system audio + microphone (system audio needs macOS 15+)
 - Menu bar extras: network info, sticky note, toggle hidden files, restart Finder, launch at login
 - Swappable app icon (presets or your own square PNG)
+- Sticky notes: multiple foldable notes with checklists; right-click to create, fold, pin or delete
 - A few translucent dark themes
 - Built-in updater: one click — it downloads, verifies the sha256, replaces itself and relaunches
 
 ## Download
 
-Current build: **[茄子！-1.21.0-universal.zip](./茄子！-1.21.0-universal.zip)** (2.4 MB)
+Current build: **[茄子！-1.22.0-universal.zip](./茄子！-1.22.0-universal.zip)** (2.4 MB)
 
 Unzip, drag `茄子！.app` into Applications. If macOS complains it cannot verify the developer, right-click → Open (the app is self-signed, no Apple Developer certificate). Requires macOS 12.3+, universal (Intel + Apple Silicon).
 

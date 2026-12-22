@@ -1,8 +1,8 @@
 {
-  "version": "1.21.0",
-  "build": 39,
-  "notes": "恢复「乔治」猫脸图标（设置 → 程序图标：斑斑、乔治、茄子、黑黑、胡子）；菜单栏图标改为先裁掉透明边再等比缩放，黑黑、胡子不再显得很小。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.21.0-universal.zip",
-  "sha256": "84c3454e0706d07414b908885ac4aeb79340a5266db5401af4c4a2bf24df1617",
+  "version": "1.22.0",
+  "build": 40,
+  "notes": "便签新增右键菜单：右键（或按住 Control 点按）可新建便签、折叠便签（只留标题条，窗口缩到标题高度，再右键展开会还原原高度）、置顶、堆叠全部、编辑和删除；折叠状态会记住。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.22.0-universal.zip",
+  "sha256": "eb5cfc13b40f08111f4b65f6c410c25af8beaeaf9e0c7e88c512cc86a4f36311",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
