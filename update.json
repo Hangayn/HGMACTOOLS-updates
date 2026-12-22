@@ -1,8 +1,8 @@
 {
-  "version": "1.20.0",
-  "build": 38,
-  "notes": "修复菜单顶部 Cheeeeese! 像素 logo 在真机上不显示（现在是深色菜单主题下的完整横幅）；堆叠便签后拖动任意一张会带动整叠一起移动，展开与自动缩回不受影响。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.20.0-universal.zip",
-  "sha256": "c3b71d26ac52fbeea30669a8e98272bc58c93eb00e229169c5baecc86560a557",
+  "version": "1.21.0",
+  "build": 39,
+  "notes": "恢复「乔治」猫脸图标（设置 → 程序图标：斑斑、乔治、茄子、黑黑、胡子）；菜单栏图标改为先裁掉透明边再等比缩放，黑黑、胡子不再显得很小。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.21.0-universal.zip",
+  "sha256": "84c3454e0706d07414b908885ac4aeb79340a5266db5401af4c4a2bf24df1617",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
