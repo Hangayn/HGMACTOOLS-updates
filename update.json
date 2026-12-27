@@ -1,8 +1,8 @@
 {
-  "version": "1.22.0",
-  "build": 40,
-  "notes": "便签新增右键菜单：右键（或按住 Control 点按）可新建便签、折叠便签（只留标题条，窗口缩到标题高度，再右键展开会还原原高度）、置顶、堆叠全部、编辑和删除；折叠状态会记住。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.22.0-universal.zip",
-  "sha256": "eb5cfc13b40f08111f4b65f6c410c25af8beaeaf9e0c7e88c512cc86a4f36311",
+  "version": "1.23.0",
+  "build": 41,
+  "notes": "新增 2027 元旦特别版：12/30 到 1/2 菜单顶端换成「2027 元旦快乐」像素横幅并实时飘雪（设置 → 外观 → 元旦 2027 特效 可设为 自动 / 开 / 关）。菜单里的「便签」单独成组，不再和「网络信息」挨在一起。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.23.0-universal.zip",
+  "sha256": "f182a41514ea56ce2d39c5a351f50dcccfb26e622825ff7e2746e1b343bd11a0",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
