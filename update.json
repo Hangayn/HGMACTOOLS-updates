@@ -1,8 +1,8 @@
 {
-  "version": "1.23.1",
-  "build": 42,
-  "notes": "元旦 2027 特别版的自动开始日期提前到今天：12/29 到 1/2 菜单顶端会显示下雪的「2027 元旦快乐」像素横幅，不用再改设置。其余同 1.23.0：设置里可改 自动 / 开 / 关，便签已单独成组。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/茄子！-1.23.1-universal.zip",
-  "sha256": "289343b5790656de14e8c72f39ee6a2ea7e0c7ea2871f53989a264f485dd3deb",
+  "version": "1.23.2",
+  "build": 43,
+  "notes": "修复自动更新：download 地址现在写成百分号编码，老版本也能正常下载安装。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.23.2-universal.zip",
+  "sha256": "b3cab474f6c2964d880b03aaf4d8a26c9a80772d7b7673fbc16f60095241cdd6",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
