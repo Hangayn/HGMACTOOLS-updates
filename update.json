@@ -1,8 +1,8 @@
 {
-  "version": "1.24.0",
-  "build": 44,
-  "notes": "便签新增「自定义尺寸…」：点便签右上角齿轮 → 自定义尺寸…，输入宽高（300–1200 × 250–1200pt）即可调整窗口大小，左上角不动。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.24.0-universal.zip",
-  "sha256": "fc3fd40a20dc46e010c0cb657c07fc461d79a6ea8cc47a5ae451b8f6246c44e4",
+  "version": "1.25.0",
+  "build": 45,
+  "notes": "便签现在可以直接拖边或四角缩放窗口（纸边 6pt 拖拽区，光标会变成缩放箭头）——字号跟着窗口面积自动等比缩放（10–40pt，380×400 对应 15pt）；齿轮「自定义尺寸…」对话框同样按面积缩放字号。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.25.0-universal.zip",
+  "sha256": "97767ef18b38c918d94a1989f671f5978ce1b355ebe9689c0a66a9bf7ade2d82",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
