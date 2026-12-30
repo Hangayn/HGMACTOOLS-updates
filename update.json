@@ -1,8 +1,8 @@
 {
-  "version": "1.25.1",
-  "build": 46,
-  "notes": "修便签右下角选不中：右下角的拖拽命中区放大到盖住整块 18pt 折角翘边（原来 6pt 的角落在被斜切掉的透明区域里）。其它边、角不变。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.25.1-universal.zip",
-  "sha256": "48e6afc199c8e6cf61a06c7cea49f66fdd5fe73b876e5d7e81072e5b12773c0e",
+  "version": "1.25.2",
+  "build": 47,
+  "notes": "右下角拖拽区扩到 56pt 见方：整个折角翘边和周围那一圈都能抓住；hover 光标 push/pop 改成只 push 一次（修光标偶尔不出现）。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.25.2-universal.zip",
+  "sha256": "3586e619e0af5c47005e502d2de2990e3cb406ac32bf407c128b86d09b88fb14",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
