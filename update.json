@@ -1,8 +1,8 @@
 {
-  "version": "1.25.2",
-  "build": 47,
-  "notes": "右下角拖拽区扩到 56pt 见方：整个折角翘边和周围那一圈都能抓住；hover 光标 push/pop 改成只 push 一次（修光标偶尔不出现）。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.25.2-universal.zip",
-  "sha256": "3586e619e0af5c47005e502d2de2990e3cb406ac32bf407c128b86d09b88fb14",
+  "version": "1.25.3",
+  "build": 48,
+  "notes": "便签四周/四角的透明拖拽区之前只有 hover 有效、拖不动（macOS SwiftUI 对全透明 Color.clear 不给 DragGesture）。改成 1% 白透明层后能真正拖动缩放了；右下角 56pt 见方仍覆盖整个折角+周围。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.25.3-universal.zip",
+  "sha256": "86d8fd2e4cfbd0c88e253e8a5d96d49aaa2dd3dde3e37bcf0f8b2c20191efdae",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
