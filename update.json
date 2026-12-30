@@ -1,8 +1,8 @@
 {
-  "version": "1.23.2",
-  "build": 43,
-  "notes": "修复自动更新：download 地址现在写成百分号编码，老版本也能正常下载安装。",
-  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.23.2-universal.zip",
-  "sha256": "b3cab474f6c2964d880b03aaf4d8a26c9a80772d7b7673fbc16f60095241cdd6",
+  "version": "1.24.0",
+  "build": 44,
+  "notes": "便签新增「自定义尺寸…」：点便签右上角齿轮 → 自定义尺寸…，输入宽高（300–1200 × 250–1200pt）即可调整窗口大小，左上角不动。",
+  "download": "https://raw.githubusercontent.com/Hangayn/HGMACTOOLS-updates/main/%E8%8C%84%E5%AD%90%EF%BC%81-1.24.0-universal.zip",
+  "sha256": "fc3fd40a20dc46e010c0cb657c07fc461d79a6ea8cc47a5ae451b8f6246c44e4",
   "page": "https://github.com/Hangayn/HGMACTOOLS/releases"
 }
